@@ -1,0 +1,16 @@
+:root { font-family: Arial, sans-serif; color: #172b3b; background: #f3f5f7; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 760px; margin: 48px auto; padding: 0 24px; }
+header { display: flex; align-items: center; gap: 18px; }
+h1 { margin: 0; font-size: 30px; }
+.eyebrow { margin: 0 0 8px; color: #526371; }
+.toolbar { margin: 28px 0 16px; }
+button { font: inherit; padding: 10px 16px; border: 1px solid #185b76; border-radius: 6px; background: #185b76; color: white; cursor: pointer; }
+button:disabled { opacity: .6; cursor: wait; }
+button:focus-visible { outline: 3px solid #d39220; outline-offset: 3px; }
+#message { min-height: 1.4em; }
+#list { display: grid; gap: 16px; }
+.card { background: white; border: 1px solid #cad4db; border-radius: 8px; padding: 20px; }
+.card h2 { margin: 0 0 10px; font-size: 22px; }
+.card p { margin: 0; }

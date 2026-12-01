@@ -1,0 +1,19 @@
+{
+  "name": "fullstack-review",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0",
+    "npm": ">=10"
+  },
+  "scripts": {
+    "check:setup": "node tools/check-setup.mjs",
+    "start:plain": "node tools/serve.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.5",
+    "typescript": "6.0.3",
+    "vite": "8.3.1"
+  }
+}

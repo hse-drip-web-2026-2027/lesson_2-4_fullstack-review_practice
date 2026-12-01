@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Заявки веб-мастерской</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <main>
+    <header><img id="logo" src="/src/workshop.svg" alt="" width="48" height="48">
+      <div><p class="eyebrow">Веб-мастерская</p><h1>Заявки участников</h1></div></header>
+    <div class="toolbar"><button id="refresh" type="button">Обновить список</button>
+      <p id="message" role="status" aria-live="polite"></p></div>
+    <div id="list"></div>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
